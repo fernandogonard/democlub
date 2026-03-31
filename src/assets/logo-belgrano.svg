@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 480" role="img" aria-labelledby="logoTitle logoDesc">
+  <title id="logoTitle">Academia de Futbol Belgrano</title>
+  <desc id="logoDesc">Escudo de la Academia de Futbol Belgrano con tonos negro, celeste y dorado.</desc>
+  <defs>
+    <linearGradient id="shield" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#111827" />
+      <stop offset="1" stop-color="#060b14" />
+    </linearGradient>
+    <linearGradient id="line" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#f2be6b" />
+      <stop offset="1" stop-color="#d18d32" />
+    </linearGradient>
+    <linearGradient id="sky" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#2f7ac5" />
+      <stop offset="1" stop-color="#5ec2ff" />
+    </linearGradient>
+  </defs>
+
+  <circle cx="210" cy="235" r="208" fill="#0a101c" />
+  <circle cx="210" cy="235" r="197" fill="none" stroke="#26364f" stroke-width="6" />
+
+  <path d="M210 40 360 95v135c0 104-64 177-150 214-86-37-150-110-150-214V95z" fill="url(#shield)" stroke="url(#line)" stroke-width="12" />
+  <path d="M210 69 337 115v114c0 88-53 150-127 183-74-33-127-95-127-183V115z" fill="none" stroke="#365a84" stroke-width="5" />
+
+  <rect x="48" y="208" width="324" height="62" rx="10" fill="#0e1727" stroke="url(#line)" stroke-width="5" />
+  <rect x="56" y="216" width="308" height="46" rx="9" fill="url(#sky)" opacity="0.18" />
+
+  <text x="210" y="248" text-anchor="middle" fill="#f6b54f" font-size="38" font-family="Barlow Condensed, Arial, sans-serif" font-weight="700" letter-spacing="1.5">
+    ACADEMIA DE FUTBOL
+  </text>
+
+  <text x="210" y="305" text-anchor="middle" fill="#ffffff" font-size="40" font-family="Barlow Condensed, Arial, sans-serif" font-weight="600" letter-spacing="3">
+    BELGRANO
+  </text>
+
+  <path d="M96 170c44-42 90-48 136-25" fill="none" stroke="#e7a547" stroke-width="8" stroke-linecap="round" />
+  <path d="M119 184c35-24 69-26 100-13" fill="none" stroke="#cf8a2c" stroke-width="7" stroke-linecap="round" />
+
+  <g transform="translate(286 132) scale(1.05)">
+    <circle cx="35" cy="35" r="33" fill="#f5f7fa" stroke="#2a2d35" stroke-width="3" />
+    <polygon points="35,15 46,24 42,38 28,38 24,24" fill="#2a2d35" />
+    <path d="M35 15 24 24m22 0-4 14m-14 0 7 11m7-11 7 11m-21 0 14 0" stroke="#2a2d35" stroke-width="2" fill="none" stroke-linecap="round" />
+  </g>
+
+  <polygon points="210,346 227,376 210,406 193,376" fill="#f2b252" stroke="#d18d32" stroke-width="4" />
+</svg>
